@@ -1,0 +1,21 @@
+seed: 42
+training:
+  epochs: 20
+  batch_size: 2
+  learning_rate: 0.0001
+  workers: 0
+  log_every: 20
+model:
+  latent_channels: 64
+  hidden_channels: 96
+  flow_scale: 1.0
+loss:
+  lambda_rate: 0.01
+  lambda_visual: 1.0
+  lambda_task: 0.0
+  distortion: mse
+  # Task loss is disabled until a compatible frozen tracker adapter is configured.
+data:
+  image_size: [256, 448]
+  max_frames: null
+  extensions: [.jpg, .jpeg, .png, .bmp]

@@ -1,0 +1,7 @@
+{
+  "stage": "prep",
+  "run_id": "prep",
+  "dataset": "MOT17",
+  "gpu": false,
+  "seed": 0
+}

@@ -1,0 +1,111 @@
+{
+  "stage": "run",
+  "dataset": "MOT17",
+  "image_size": [
+    576,
+    1024
+  ],
+  "gop": 8,
+  "crop": [
+    256,
+    448
+  ],
+  "train_seqs": [
+    "02",
+    "04",
+    "10",
+    "11",
+    "13"
+  ],
+  "train_frames": 4,
+  "batch_size": 1,
+  "lr": 0.0002,
+  "iters": 900,
+  "log_every": 50,
+  "lambda_vis": 400.0,
+  "rho_task": 0.1,
+  "lambda_gate": 0.05,
+  "qstep_res": 1.0,
+  "qstep_mv": 0.5,
+  "qstep_train": [
+    1.0
+  ],
+  "qstep_grid": [
+    1.0
+  ],
+  "crf_grid": [
+    28,
+    33,
+    36,
+    38,
+    40,
+    44
+  ],
+  "tracker": {
+    "weights": "yolov8s.pt",
+    "conf": 0.25,
+    "iou": 0.5,
+    "imgsz": 640
+  },
+  "codec": {
+    "flow": "raft",
+    "flow_iters": 8,
+    "flow_downscale": 2,
+    "latent_channels": 64,
+    "hidden_channels": 48,
+    "mv_channels": 32,
+    "use_gate": true,
+    "gate_rate": true,
+    "intra": "compressai",
+    "intra_quality": 3,
+    "intra_model": "bmshj2018-hyperprior",
+    "entropy": "hyperprior"
+  },
+  "eval_clips": [
+    {
+      "seq": "09",
+      "start": 1,
+      "n": 150
+    },
+    {
+      "seq": "09",
+      "start": 151,
+      "n": 150
+    },
+    {
+      "seq": "09",
+      "start": 301,
+      "n": 150
+    },
+    {
+      "seq": "05",
+      "start": 1,
+      "n": 150
+    },
+    {
+      "seq": "05",
+      "start": 151,
+      "n": 150
+    },
+    {
+      "seq": "05",
+      "start": 301,
+      "n": 150
+    }
+  ],
+  "use_gate": true,
+  "run_id": "run_lambda_rd",
+  "seed": 0,
+  "x265_preset": "medium",
+  "train_image_size": [
+    288,
+    512
+  ],
+  "max_frames": 400,
+  "lambda_grid": [
+    100.0,
+    400.0,
+    1600.0,
+    6400.0
+  ]
+}

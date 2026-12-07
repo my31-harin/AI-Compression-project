@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.dist/
+build/
+dist/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Tests, type checkers, and linters
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.idea/
+.vscode/
+
+# Data, weights, and experiment output
+/data/
+/datasets/
+/runs/
+/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.mp4
+
+# ---- experiment artefacts / kaggle ----
+kernels/tadvc/src/
+kernels/tadvc/config.json
+kernels/tadvc/kernel-metadata.json
+runs/
+*.pt
+data/
+reports/xcheck/
+kernels/tadvc/_run_gen.py
+runs/kaggle/logs/*.body.txt
+
+# experiment artefacts (regenerate, do not commit)
+*.npy
+*.pt
+runs/
+kaggle_out/
+projects/
+data/
+*.zip

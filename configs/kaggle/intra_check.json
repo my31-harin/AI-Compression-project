@@ -1,0 +1,16 @@
+{
+  "stage": "intra_check",
+  "run_id": "intra_check",
+  "dataset": "MOT17",
+  "gpu": false,
+  "image_size": [
+    576,
+    1024
+  ],
+  "intra_qualities": [
+    1,
+    3,
+    5
+  ],
+  "intra_model": "bmshj2018-hyperprior"
+}

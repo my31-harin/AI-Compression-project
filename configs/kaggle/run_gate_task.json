@@ -1,0 +1,89 @@
+{
+  "stage": "run",
+  "dataset": "MOT17",
+  "image_size": [
+    576,
+    1024
+  ],
+  "gop": 8,
+  "crop": [
+    256,
+    448
+  ],
+  "train_seqs": [
+    "02",
+    "04",
+    "10",
+    "11",
+    "13"
+  ],
+  "train_frames": 4,
+  "batch_size": 1,
+  "lr": 0.0002,
+  "iters": 900,
+  "log_every": 50,
+  "lambda_vis": 400.0,
+  "rho_task": 0.1,
+  "lambda_gate": 0.05,
+  "qstep_res": 1.0,
+  "qstep_mv": 0.5,
+  "qstep_train": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "qstep_grid": [
+    0.5,
+    1.5,
+    4.0
+  ],
+  "crf_grid": [
+    28,
+    32,
+    40,
+    44
+  ],
+  "tracker": {
+    "weights": "yolov8s.pt",
+    "conf": 0.25,
+    "iou": 0.5,
+    "imgsz": 640
+  },
+  "codec": {
+    "flow": "raft",
+    "flow_iters": 8,
+    "flow_downscale": 2,
+    "latent_channels": 64,
+    "hidden_channels": 48,
+    "mv_channels": 32,
+    "use_gate": true,
+    "gate_rate": true
+  },
+  "eval_clips": [
+    {
+      "seq": "09",
+      "start": 1,
+      "n": 200
+    },
+    {
+      "seq": "09",
+      "start": 251,
+      "n": 200
+    },
+    {
+      "seq": "05",
+      "start": 1,
+      "n": 200
+    }
+  ],
+  "use_gate": true,
+  "run_id": "run_gate_task",
+  "seed": 0,
+  "x265_preset": "medium",
+  "train_image_size": [
+    288,
+    512
+  ],
+  "max_frames": 400
+}

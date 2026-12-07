@@ -1,0 +1,85 @@
+{
+  "stage": "diag",
+  "run_id": "diag",
+  "dataset": "MOT17",
+  "checkpoint": "/kaggle/input/tadvc-ckpt/checkpoint.pt",
+  "image_size": [
+    576,
+    1024
+  ],
+  "gop": 8,
+  "qstep_grid": [
+    1.0
+  ],
+  "qstep_res": 1.0,
+  "qstep_mv": 0.5,
+  "crf_grid": [
+    28,
+    33,
+    38,
+    44
+  ],
+  "track_crf": 28,
+  "x265_preset": "medium",
+  "tracker": {
+    "weights": "yolov8s.pt",
+    "conf": 0.25,
+    "iou": 0.5,
+    "imgsz": 640
+  },
+  "codec": {
+    "flow": "raft",
+    "flow_iters": 8,
+    "flow_downscale": 2,
+    "latent_channels": 64,
+    "hidden_channels": 48,
+    "mv_channels": 32,
+    "use_gate": true,
+    "gate_rate": true,
+    "intra": "compressai",
+    "intra_quality": 3
+  },
+  "eval_clips": [
+    {
+      "seq": "09",
+      "start": 1,
+      "n": 150
+    },
+    {
+      "seq": "09",
+      "start": 151,
+      "n": 150
+    },
+    {
+      "seq": "09",
+      "start": 301,
+      "n": 150
+    },
+    {
+      "seq": "05",
+      "start": 1,
+      "n": 150
+    },
+    {
+      "seq": "05",
+      "start": 151,
+      "n": 150
+    },
+    {
+      "seq": "05",
+      "start": 301,
+      "n": 150
+    },
+    {
+      "seq": "05",
+      "start": 451,
+      "n": 150
+    },
+    {
+      "seq": "05",
+      "start": 601,
+      "n": 150
+    }
+  ],
+  "machine_shape": "NvidiaTeslaP100"
+}

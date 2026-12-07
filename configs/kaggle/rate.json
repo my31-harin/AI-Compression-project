@@ -1,0 +1,59 @@
+{
+  "stage": "rate",
+  "run_id": "rate",
+  "dataset": "MOT17",
+  "rate_seq": "09",
+  "image_size": [
+    576,
+    1024
+  ],
+  "gop": 8,
+  "crop": [
+    256,
+    448
+  ],
+  "train_seqs": [
+    "02",
+    "04"
+  ],
+  "train_frames": 3,
+  "batch_size": 1,
+  "lr": 0.0003,
+  "rate_iters": 80,
+  "max_frames": 40,
+  "lambda_vis_grid": [
+    50.0,
+    5000.0
+  ],
+  "rho_task_grid": [],
+  "task_probe_lambda": 500.0,
+  "qstep_train": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "tracker": {
+    "weights": "yolov8s.pt",
+    "conf": 0.25,
+    "iou": 0.5,
+    "imgsz": 640
+  },
+  "codec": {
+    "flow": "raft",
+    "flow_iters": 8,
+    "flow_downscale": 2,
+    "latent_channels": 64,
+    "hidden_channels": 48,
+    "mv_channels": 32,
+    "use_gate": true,
+    "gate_rate": true
+  },
+  "seed": 0,
+  "x265_preset": "medium",
+  "use_task": false,
+  "train_image_size": [
+    288,
+    512
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "stage": "entropy_check",
+  "run_id": "entropy_check",
+  "dataset": "MOT17",
+  "gpu": false,
+  "image_size": [
+    576,
+    1024
+  ]
+}
